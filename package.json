@@ -1,16 +1,13 @@
 {
   "name": "bombsquad",
   "version": "0.0.0",
+  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build"
   },
   "dependencies": {
-    "vue": "^3.0.0-rc.1"
-  },
-  "devDependencies": {
-    "vite": "^1.0.0-rc.1",
-    "@vue/compiler-sfc": "^3.0.0-rc.1"
+    "vue": "^3.5.47"
   },
   "overrides": {
     "node-forge": "^1.4.0",
@@ -19,5 +16,12 @@
     "selfsigned": "^5.5.0",
     "glob": "^15.0.5",
     "@koa/cors": "^5.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^8.4.4"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
