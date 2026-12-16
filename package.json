@@ -11,5 +11,13 @@
   "devDependencies": {
     "vite": "^1.0.0-rc.1",
     "@vue/compiler-sfc": "^3.0.0-rc.1"
+  },
+  "overrides": {
+    "node-forge": "^1.4.0",
+    "postcss": "^8.5.35",
+    "serialize-javascript": "^7.1.5",
+    "selfsigned": "^5.5.0",
+    "glob": "^15.0.5",
+    "@koa/cors": "^5.0.0"
   }
 }
